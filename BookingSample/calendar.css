@@ -1,0 +1,80 @@
+/* -------- Month Navigation -------- */
+.month-nav {
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  margin-bottom:10px;
+}
+.month-nav button {
+  background:#8c6239;
+  color:#fff;
+  border:none;
+  padding:6px 12px;
+  border-radius:6px;
+  cursor:pointer;
+  transition:0.2s;
+}
+.month-nav button:hover { background:#704a2e; }
+.month-nav span { font-weight:600; font-size:16px; }
+
+/* -------- Weekdays -------- */
+.calendar.weekdays {
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:8px;
+  font-weight:600;
+  text-align:center;
+  margin-bottom:5px;
+  color:#5b3e2b;
+}
+
+/* -------- Calendar Days -------- */
+#calendar {
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:8px;
+}
+.day {
+  background:#fff5e6;
+  padding:6px;
+  border-radius:8px;
+  border:1px solid #e0d4c2;
+  cursor:pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  min-height:70px;
+  font-size:12px;
+}
+.day:hover {
+  transform:translateY(-2px);
+  box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+.day strong { display:block; margin-bottom:4px; font-weight:600; }
+
+/* Hall Styling */
+.hall { font-size:11px; margin:2px 0; padding:2px 4px; border-radius:6px; }
+.green { background:#dff5e1; color:#2e7d32; }
+.yellow { background:#fff4d6; color:#b08300; }
+.red { background:#fbe7e6; color:#c0392b; }
+
+/* Modal */
+.modal {
+  display:none; position: fixed; inset:0;
+  background: rgba(0,0,0,0.4); z-index:10;
+}
+.modal-content {
+  background:#fff8f0;
+  width:350px; margin:6% auto;
+  padding:20px; border-radius:12px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.15);
+}
+.modal-content h3 { margin-top:0; font-weight:500; color:#5b3e2b; }
+.modal-content label { display:block; margin-top:10px; font-size:13px; color:#4b3f35; }
+.modal-content input, .modal-content select {
+  width:100%; padding:6px 8px; margin-top:4px;
+  border-radius:6px; border:1px solid #d5c7b0; font-size:13px; outline:none; transition:0.2s;
+}
+.modal-content input:focus, .modal-content select:focus { border-color:#8c6239; }
+button { width:100%; margin-top:12px; padding:8px; border:none; border-radius:6px; background:#8c6239; color:#fff; font-size:14px; cursor:pointer; transition:0.2s; }
+button:hover { background:#704a2e; }
+button.cancel { background:#d5c7b0; margin-top:6px; }
+button.cancel:hover { background:#bfa38c; }

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Booking Calendar 2026</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+<div class="sidebar">
+  <h2>Wood Cabin Grove</h2>
+  <ul>
+    <li><a href="index.html">Dashboard</a></li>
+    <li><a href="calendar.html">Booking Calendar</a></li>
+    <li><a href="#">Payments</a></li>
+    <li><a href="#">Facilities</a></li>
+  </ul>
+</div>
+
+<div class="main-content">
+  <h1>Booking Calendar 2026</h1>
+  <p class="legend">🟢 Available | 🟡 Pencil | 🔴 Booked</p>
+
+  <!-- Month Navigation -->
+  <div class="month-nav">
+    <button onclick="prevMonth()">&#8592; Previous</button>
+    <span id="monthName"></span>
+    <button onclick="nextMonth()">Next &#8594;</button>
+  </div>
+
+  <!-- Weekday headers -->
+  <div class="calendar weekdays">
+    <div>Sun</div>
+    <div>Mon</div>
+    <div>Tue</div>
+    <div>Wed</div>
+    <div>Thu</div>
+    <div>Fri</div>
+    <div>Sat</div>
+  </div>
+
+  <!-- Calendar days -->
+  <div id="calendar" class="calendar"></div>
+</div>
+
+<!-- Booking Modal -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h3>Date: <span id="dateText"></span></h3>
+
+    <label>Hall</label>
+    <select id="hall">
+      <option>Acacia Hall</option>
+      <option>Molave Hall</option>
+      <option>Chico Room</option>
+      <option>Duhat Room</option>
+      <option>Pool</option>
+      <option>Garden</option>
+    </select>
+
+    <label>Event Type</label>
+    <select id="eventType">
+      <option>Wedding</option>
+      <option>Birthday</option>
+      <option>Corporate</option>
+      <option>Debut</option>
+      <option>Anniversary</option>
+      <option>Other</option>
+    </select>
+
+    <label>Time</label>
+    <input type="time" id="eventTime">
+
+    <label>Status</label>
+    <select id="status">
+      <option value="yellow">Pencil Booking</option>
+      <option value="red">Booked</option>
+    </select>
+
+    <label>Client Name</label>
+    <input type="text" id="clientName" placeholder="Client Name">
+
+    <label>Down Payment</label>
+    <input type="number" id="downPayment" placeholder="0">
+
+    <label>Total Payment</label>
+    <input type="number" id="totalPayment" placeholder="0">
+
+    <button onclick="saveBooking()">Save</button>
+    <button class="cancel" onclick="closeModal()">Cancel</button>
+  </div>
+</div>
+
+
+<script src="calendar.js"></script>
+</body>
+</html>
